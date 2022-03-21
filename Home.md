@@ -1,5 +1,6 @@
 <!-- Editors Note [D3X]:--READ ME BEFORE EDITING: https://github.com/D3X1KAXYZ/Project_Brutality/wiki/_PB3.0-Wiki-Editing-Readme
 -->
+<blockquote><code>NOTE: The wiki is a Work in Progress. Many pages are either blank, incomplete, or just need polished.</code></blockquote>
 
 # PROJECR BRUTALITY 3.0 WIKI ![Project Brutality 3 logo](/pa1nki113r/Project_Brutality/blob/master/HIRES/M_DOOMPB.png)
 
