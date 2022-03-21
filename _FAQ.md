@@ -1,0 +1,246 @@
+<!-- Editors Note [D3X]:--READ ME BEFORE EDITING: https://github.com/D3X1KAXYZ/Project_Brutality/wiki/_PB3.0-Wiki-Editing-Readme
+-->
+
+<h1> Frequently Asked Questions </h1>
+
+<h3>Ports</h3>
+<details open><summary>Show/Hide</summary>
+
+<h5><u>What port do I use to PB3.0?</u></h5>
+<table>
+  <thead>
+	<th>Source<br>Port</th>
+	<th>Minimum<br>Version</th>
+	<th>Notes</th>
+  </thead>
+  <tbody>
+	<tr>
+		<td><b>GZDooM</b></td>
+		<td><b>4.5.0</b></td>
+		<td><b>Use the latest version for guaranteed compatibility</b></td>
+	</tr>
+	<tr>
+		<td>LZDooM</td>
+		<td>3.88a</td>
+		<td>May be discontinued at anytime. Compatibility is not guaranteed.</td>
+	</tr>
+	<tr>
+		<td>Zandronum</td>
+		<td><b>Not supported</b></td>
+		<td><li>Zandronum does not support ZScript.</li> <blockquote> There are no Official versions of PB3.0 for Zandronum, nor are there plans to make one.<br>Any Zandronum pb3.0 builds are fan made and have no affiliation to the project.<br>We are not responsible for any bugs or the development of said mods</blockquote></td>
+	</tr>
+  </tbody>
+</table>
+<dl>
+	<dt><h4><u>How do I play on IOS?</u></h4></dt>
+	<dd><blockquote> Sadly, there currently is no known PB compatible GZDooM port for IOS</blockquote></dd>
+	<dt><h4><u>How do I play on Android?</u></h4></dt>
+	<dd><blockquote>You can play using <a title="Buy it here" href="https://play.google.com/store/apps/details?id=com.opentouchgaming.deltatouch&hl=en_US&gl=US">Delta Touch</a>.<Sup><b>Note:</b> We are not sponsored by or affiliated with Delta Touch or Open Touch Gaming.</Sup><br>There are currently no other PB compatible Gzdoom ports for android at the time of of writing this.</blockquote></dd>
+	<dt><h4><u>Is it ok if I port it over to Zandronum?</u></h4></dt>
+	<dd><blockquote>You are welcome to try, though do be respectful of our work and use proper modding etiquette.</blockquote></dd>
+</dl>
+</details>
+
+<h3>Loaders and Add-ons</h3>
+<details open><summary>Show/Hide</summary>
+
+<dl>
+	<dt><h4><u>What is a loader?</u></h4></dt>
+	<blockquote><dd>A front end mod Loader/launcher is program that makes it easy to configure your source port of choice to run mods and add-ons</dd></blockquote>
+	<dt><u>Do I really need this? Drag and drop works just fine for me.</u></dt>
+	<blockquote><dd>We highly recommend one, as some mods and add-ons do not load properly. It also makes debugging issues and swapping mods in and out so much easier.</dd></blockquote>
+	<dt><H4><u>I am looking for a loader. Any recommendations?</u></H4></dt>
+</dl>
+<h5>
+Developer Recommendations
+</h5>
+<sup><em><b>The following tables of loaders are based on personal experiences, not cold hard facts. Some info may not be entirely accurate.</b></em></sup>
+<details><summary>Mobile Key</summary><table>
+<th rowspan=2>key</th><td>W</td><td>L</td><td>M</td><td>✅</td><td>⚠️</td><td>❌</td><td>❕</td><td>❓</td>
+<tr><td>Windows</td><td>Linux</td><td>Mac</td><td>Binary<br/>Available</td><td>Can be compiled for</td><td>not supported</td><td>some self assembly required</td><td>Unknown</td></tr>
+</table></details>
+<table>
+	<thead>
+		<tr>
+			<th>Loader</th>
+			<th>Pros</th>
+			<th>Cons</th>
+			<th>Notes</th>
+			<th colspan="4">Platforms</th>
+		</tr>
+	</thead>
+	<tbody>
+	<tr><td colspan="8"></td></tr>
+	<tr rowspan="3">
+	<td rowspan="3"><abbr title="ZDoom launcher">ZDL</abbr><br/><sup>zdoom launcher</sup><br/><br/>Releases:<BR/><a Href="https://github.com/lcferrum/qzdl/releases" title="release date: May 2, 2019 
+Latest activity: May 22, 2019 (inactive)">3-1.1</a><BR/><a href="https://github.com/qbasicer/qzdl/releases/tag/v3.2.2.2-stable" title="original qzdl
+release date: Oct 26, 2013
+Latest activity: Oct 5, 2021 (slow)">3.2.2.2</a></td>
+<td colspan="3"></td>
+				<th>Fork</th>
+				<th><abbr title="Windows">W</abbr></th>
+				<th><abbr Title="Linux">L</abbr></th>
+				<th><abbr title="Mac OS">M</abbr></th>
+				</tr><tr>
+		<td rowspan="2"><li>A popular launcher</li><li>Simple and Flexible</li></td>
+			<td rowspan="2"><li>Configs dont always work</li><li>Development is stale</li><li>No built-in library function</li></td>
+			<td rowspan="2"><li>There are several different forks, making finding the latest version confusing.</li>
+			<li>Version 3.2.2.2 is the last qbasicer build to include binaries.<br/>Newer versions do exist but they require users to compile it themselves into a binary.</li></td>
+				<th>lcferrum<br/>3-1.1</th>
+				<td><br/><abbr title="Executable Available">✅</abbr></td>
+				<td><br/><abbr title="binary Available">✅</abbr></td>
+				<td><br/><abbr title="can be compiled for">⚠️</abbr></td>
+				</tr>
+				<tr>
+				<th>qbasicer<br/>3.2.2.2</th>
+				<td><br/><abbr title="Executable Available">✅</abbr></td>
+				<td><br/><abbr title="can be compiled for">⚠️</abbr></td>
+				<td><br/><abbr title="can be compiled for">⚠️</abbr></td>
+		</tr>
+		<tr><td colspan="8"></td></tr>
+		<tr>
+		<td rowspan="2"><a href="https://github.com/Youda008/DoomRunner/releases">DoomRunner</a></td>
+		<td colspan="3"></td>
+		<th>other</th>
+				<th><abbr title="Windows">W</abbr></th>
+				<th><abbr Title="Linux">L</abbr></th>
+				<th><abbr title="Mac OS">M</abbr></th>
+		</tr><tr>
+			<td rowspan="1">
+				<ul>
+					<li>Flexible</li>
+					<li>Infinite preset list</li>
+					<li>Highly configurable DMFLAGS and multiplayer settings</li>
+				</ul>
+			</td>
+			<td rowspan="1">
+				<ul>
+					<li>No built-in mod library function</li>
+				</ul>
+			</td>
+			<td rowspan="1">
+				<ul>
+					<li>Similar feature set and design to zde</li>
+					<ul>
+						<li>Does not have a built in console output logger</li>
+					</ul>
+					<li>Development seems to be slow but active</li>
+				</ul>
+			</td>
+				<td><a href="https://aur.archlinux.org/packages/doomrunner" title="Download via Package Manager">Arch-linux</a></td>
+				<td><br/><abbr title="Executable Available x32 and x64">✅</abbr></td>
+				<td><br/><abbr title="binary Available">✅</abbr></td>
+				<td><br/><abbr title="not compatible">❌</abbr></td>
+				</tr>
+				<tr></tr><tr><td colspan="8"></td></tr>
+		<tr rowspan="2">
+		<td rowspan="2"><a href="/FreaKzero/ssgl-doom-launcher/releases/tag/v2.0.0-devpreview.24"><abbr title="Super Shotgun Launcher">SSGL</abbr></a><br/><sub>super shotgun launcher</sub></td>
+		<td colspan="3"></td>
+				<th>Windows</th>
+				<th>Linux</th>
+				<th colspan="2">Mac</th>
+				</tr><tr>
+			<td rowspan="2"><li>Modern design<li>GUI Themes</li><li>Perfect for beginners</li><li>Good for casual players</li><li>Multi-platform (Windows, Mac, Linux)</li></td>
+			<td rowspan="2"><li>Development is slow</li><li>Not so great for veterans</li><li>Not as flexible as the above</li></td>
+			<td rowspan="2"><li>Works best with simple directory layouts</li><li>May be a bit confusing for anyone familiar with other loaders</li><li>Loading directories and files with unrecognized extensions require command-line</li></td>
+				<td><br/><abbr title="Executable Available">✅</abbr></td>
+				<td><br/><abbr title="binary Available">✅</abbr></td>
+				<td colspan="2"><br/><abbr title="binary Available">✅</abbr></td>
+		</tr>
+	</tbody>
+</table>
+Other launchers
+<table>
+	<thead>
+		<tr>
+			<th>Loader</th>
+			<th>Platforms</th>
+			<th>Pros</th>
+			<th>Cons</th>
+			<th>Notes</th>
+		</tr>
+	<tbody>
+		<tr>
+		<td><a Href="https://www.moddb.com/mods/doom-mod-loader/news/doom-mod-loader-v24-is-out"><abbr title="Doom mod loader">DML</abbr></a></td>
+		<td><dl>
+		<dt>Stable</dt>
+		<dd>Windows (.exe)</dd>
+		<dt>Beta</dt>
+		<dd>Windows (.exe)</dd>
+		</dl></td>
+			<td><li>Flexible</li><li>Library allows multiple paths</li><li>Port video and rendering settings</li></td>
+			<td><li>UI is window heavy</li><li>Has issues with UI refresh/updates</li></td>
+			<td><li>Might be a bit overwhelming at first</li><li>UI text and elements are not uniform</li><li>Loading directories and files with unrecognized extensions require command-line</li>
+			<li>Windows only</li></td>
+		</tr>
+		<tr>
+		<td><a Href="https://sourceforge.net/projects/zdexe/files/"><abbr title="ZDoom executor">ZDE</abbr></a></td>
+			<td><dl>
+			<dt>Stable</dt>
+			<dd>Windows (.exe)</dd>
+			<dt>Dev build (source)</dt>
+			<dd>most platforms</dd>
+			</dl></td>
+			<td><li>Multiplayer and video configuration settings</li><li>Flexible</li><li>Helpful for debugging</li><li>10 quick profile buttons</li></td>
+			<td><li>Development is active, but slow</li><li>Only 1 pwad directory configurable in library</li></td>
+			<td><ul><li>Similar feature set to Doom Runner</li>
+			<ul>
+				<li>Would only recommend ZDE over Doom Runner if you are a developer</li>
+				<li>The ability to pipe zdoom output to ZDE's console is handy for debugging</li>
+			</ul>
+			<li>Using Ipk3s and other unconventional IWAD files requires deselecting <code>Options->Check for IWAD</code></li>
+			<li>released for windows, however can be built for other platforms</li>
+			</ul>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<dl>
+	<dt><u><h4>My add-ons won't load properly. I keep getting errors.</h4></u></dt>
+	<dd><ol>
+		<b><li>Make sure your load order is correct</li></b>
+		<ol>
+			<u><li>Maps</li></u>
+			<blockquote><dd>Maps come first in order for Project Brutality or any mods to override the necessary files to make it compatible.</dd></blockquote>
+			<u><li>Music Mods</li></u>
+			<blockquote><dd>Music mods come after maps so they can override any music that the map may have.</dd></blockquote>
+			<u><li>Main Mods</li></u>
+			<blockquote><dd>Project Brutality and other mods sit here so they can override the map files but don’t override addon files.</dd></blockquote>
+			<u><li>Mod Addons</li></u>
+			<blockquote><dd>Supported addons/mods come after your main mod so they don’t get overwritten and cause errors.</dd></blockquote>
+			<u><li>HUDs</li></u>
+			<blockquote><dd>Heads Up Display addons (HUDs) come last in order to get all the necessary items and mechanics integrated into the HUD.</dd></blockquote>
+		</ol>
+		<b><li>Check for any updates</li></b>
+		<b><li>Check your addons for compatibility issues</li></b>
+			<blockquote><ul>
+			<li>Add-ons of the same type may cause issues</li>
+			<li>Some addons may have their own load order requirements. You should consult any posts or documentation included with add-ons</li>
+			<li>Look through the console output for red error messages. Yellow messages can just be ignored as they are warnings, not errors.</li>
+			<li>If all else fails, remove/deselect all add-ons and start re-adding the add-ons one by one</li>
+			</ul></blockquote>
+	</ol>
+	</dd>
+	<dt><u><h4>Where can I find or share my add-ons for PB3.0?</h4></u></dt>
+	<blockquote><dd>
+		<li><a href="https://discord.gg/2hJxXPc">Project Brutality Public Discord Server</a></li>
+		<li><a Href="https://brutalrepository.pl/">The Brutal Repository</a></li>
+		<!--<li><a href="https://www.moddb.com/mods/project-brutality">Moddb page</a></li>-->
+		<li><a href="https://projectbrutality.com/">Project Brutality website</a></li>
+	</dd></blockquote>
+</dl>
+</details>
+
+<H3>Project Brutality</H3>
+<details open><summary>Show/Hide</summary>
+<dl>
+	<dt><u><h4>When will PB 3.0 be released?</h4></u></dt>
+	<blockquote><dd>When its done. We do not have a date or an estimate. It could come out tomorrow, it could come out in 10 years, or it could never come out. It would be nice if we could see the future, but we cannot. We have a lot of work to do, so please be patient. If you need your PB fix, play PB 2.03 or <a href="https://github.com/pa1nki113r/Project_Brutality/archive/refs/heads/master.zip"> download the 3.0 dev build.</a></dd></blockquote>
+	<dt>Why is it taking so long? BD came out years ago. Why don't my BD and old PB add-ons work with the latest dev build?</dt><br>
+	<blockquote><dd>Over the years, PB has evolved from a mere addon to a extended version of brutal doom. With 3.0, however, We are breaking away from BD entirely and completely overhauling the mod. Once the mod is finished, it will have a New gore system (powered by nashgore), new  monsters and AI, New weapons and sprites, etc. Currently, we are in the middle of the weapon overhaul, and have started overhauling some monster code. There is still a lot more to do, and nothing is exactly set in stone, so keep this in mind while playing.
+</dd></blockquote>
+<dt><h4><u>The main menu is messed up. The logo and menu are overlapping.</u></h4></dt>
+<blockquote><dd>You need to Enable Clean menu scaling in GZDooM by turning the following setting off:<br><code>Full Options Menu → Miscellaneous Options → Disable Clean Menu Scaling.</code></dd></blockquote>
+</dl>
+</details>
