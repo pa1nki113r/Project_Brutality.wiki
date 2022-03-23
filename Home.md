@@ -9,7 +9,7 @@ _Please note: Project Brutality is currently in active development. Everything i
 
 The tides of hell are changing and the hordes of demons are hungrier. What started as a mere add-on for one of the most influential and iconic DooM mods is getting a complete overhaul. Everything from the arsenal and hud to the monsters and gore. Even the way you maneuver has changed. 
 
-* You will RUN.
+**You will RUN.**
 
 Dash your way past Imp fireballs and former humans' bullets as you close the gap on your target or slide kick your way through a field of corpses as you kite a revenant missile on your tail. Clamber over ledges that were once too high to reach, just to save yourself from an unlucky encounter with an archvile.
 
