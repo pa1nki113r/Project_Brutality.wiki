@@ -251,5 +251,7 @@ Other launchers
 </blockquote>
 <dt><h4><u>The main menu is messed up. The logo and menu are overlapping.</u></h4></dt>
 <blockquote><dd>You need to Enable Clean menu scaling in GZDooM by turning the following setting off:<br><code>Full Options Menu → Miscellaneous Options → Disable Clean Menu Scaling.</code></dd></blockquote>
+<dt><h4><u>I am not getting any upgrades when I play. How can I get more upgrades? </u></h4></dt>
+<blockquote><dd>We are aware that the spawning system is rather skewed and stingy. This is due to the overhaul. We will fix this at some point, though not sure when exactly. In the meantime, we recommend using the <code>Chaotic random</code> preset as the odds are way higher.</dd></blockquote>
 </dl>
 </details>
