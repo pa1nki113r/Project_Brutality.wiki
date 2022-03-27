@@ -253,5 +253,21 @@ Other launchers
 <blockquote><dd>You need to Enable Clean menu scaling in GZDooM by turning the following setting off:<br><code>Full Options Menu → Miscellaneous Options → Disable Clean Menu Scaling.</code></dd></blockquote>
 <dt><h4><u>I am not getting any upgrades when I play. How can I get more upgrades? </u></h4></dt>
 <blockquote><dd>We are aware that the spawning system is rather skewed and stingy. This is due to the overhaul. We will fix this at some point, though not sure when exactly. In the meantime, we recommend using the <code>Chaotic random</code> preset as the odds are way higher.</dd></blockquote>
+<!--<dt><h4><u>I can't play. Its too laggy. How can I reduce lag?</u></h4></dt>
+<blockquote><dd>Lag. the bane of gamers the world over (<sub><sup>unless you are one of those players on COD running a lag switch XD</sup></sub>), and a thorn in our side as well. PB has been plagued with this for quite some time. Some of us have actually had to upgrade our hardware in order to allow us to work on the project, however, there maybe hope for you. Many people within the community have gone out in search of lost frames and have not come back empty handed.<br/>
+If you are having performance issues with pb3.0, Try any of the following: 
+<ul>
+<li>Close all unnecessary/background programs/processes </li>
+<li>EXIT Discord and close all browsers. (They eat up resources even if runningin the background) </li>
+<li>Set the source port process to run at a higher priority level.</li>
+<li>Make sure your system is not burning up. May want to let it cooldown first.</li>
+<li>Turn off texture filtering and lighting effects in display options/ remove texture mods</li>
+<li>If you are using PBVP models, try turning on model culling.</li>
+<li>Bind the clear gore and toggle pbvp keybinds in pb3.0. Be sure to clear gore if you start experiencing lag. you can also turn pbvp models on/off at anytime using the toggle keybind.</li>
+<li>adjust gore settings in pb.</li>
+<li>If you are using GZDooM, try changing the rendering api to opengles. If that doesn't work, try LZDooM.</li>
+<li>Run pb from internal storage.</li>
+</ul></dd></blockquote>-->
+<!--Editor's note[D3X]: zips and pk3-->
 </dl>
 </details>
