@@ -1,7 +1,8 @@
 <!-- Editors Note [D3X]:--READ ME BEFORE EDITING: https://github.com/D3X1KAXYZ/Project_Brutality/wiki/_PB3.0-Wiki-Editing-Readme
 -->
 <h1>Arsenal and Equipment</h1>
-TODO: Populate with details, images, and classnames for PB3.0 weaponry and equipment.
+<code>TODO: Populate with details, images, and classnames for PB3.0 weaponry and equipment.</code>
+<br/>To spawn an item, open the console and enter a spawn command
 <table>
 <thead><h3><th colspan="2">SLOT 1</th></h3></thead>
 <tr><th>Weapon</th><th>Spawn Command</th></tr>
