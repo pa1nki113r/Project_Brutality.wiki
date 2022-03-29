@@ -7,6 +7,7 @@
 		<a href="_FAQ"><li>FAQ</li></a>
 		<a href="_Setup-and-Installation"><li>Setup and Installation</li></a>
 		<a href="_Arsenal-and-Equipment"><li>Arsenal and Equipment</li></a>
+		<a href="_Health,-Ammo,-and-Powerups"><li>Health, Ammo, and Powerups</li></a>
 		<a href="_Bestiary"><li>Bestiary</li></a>
 		<a href="_PB-Voxel-Models"><li>PB Voxel Models</li></a>
 		<a href="_Dev-Recommendations"><li>Dev Recommendations</li></a>
