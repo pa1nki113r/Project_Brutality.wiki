@@ -3,6 +3,17 @@
 
 <h1>Arsenal and Equipment</h1>
 TODO: Populate with details, images, and classnames for PB3.0 weaponry and equipment.
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 <table>
 <thead><h3><th colspan="2">SLOT 1</th></h3></thead>
 <tr><th>Weapon</th><th>Spawn Command</th></tr>
