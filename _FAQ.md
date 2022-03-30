@@ -72,10 +72,7 @@ Developer Recommendations
 	<tbody>
 	<tr><td colspan="8"></td></tr>
 	<tr rowspan="3">
-	<td rowspan="3"><abbr title="ZDoom launcher">ZDL</abbr><br/><sup>zdoom launcher</sup><br/><br/>Releases:<BR/><a Href="https://github.com/lcferrum/qzdl/releases" title="release date: May 2, 2019 
-Latest activity: May 22, 2019 (inactive)">3-1.1</a><BR/><a href="https://github.com/qbasicer/qzdl/releases/tag/v3.2.2.2-stable" title="original qzdl
-release date: Oct 26, 2013
-Latest activity: Oct 5, 2021 (slow)">3.2.2.2</a></td>
+	<td rowspan="3"><abbr title="ZDoom launcher">ZDL</abbr><br/><sup>zdoom launcher</sup><br/><br/>Releases:<BR/><a Href="https://github.com/lcferrum/qzdl/releases" title="release date: May 2, 2019&#10;Latest activity: May 22, 2019 (inactive)">3-1.1</a><BR/><a href="https://github.com/qbasicer/qzdl/releases/tag/v3.2.2.2-stable" title="original qzdl&#10;release date: Oct 26, 2013&#10;Latest activity: Oct 5, 2021 (slow)">3.2.2.2</a></td>
 <td colspan="3"></td>
 				<th>Fork</th>
 				<th><abbr title="Windows">W</abbr></th>
@@ -147,6 +144,21 @@ Latest activity: Oct 5, 2021 (slow)">3.2.2.2</a></td>
 				<td><br/><abbr title="binary Available">✅</abbr></td>
 				<td colspan="2"><br/><abbr title="binary Available">✅</abbr></td>
 		</tr>
+		<tr></tr><tr><td colspan="8"></td></tr>
+		<tr rowspan="2">
+		<td rowspan="2"><a href="https://nephrite.uk/arachnotron">Arachnatron<br/>Launcher</a></td>
+		<td colspan="3"></td>
+				<th>Windows</th>
+				<th>Linux</th>
+				<th colspan="2">Mac</th>
+				</tr><tr>
+			<td rowspan="2"><li>Modern design<li>Custom GUI</li><li>Flexible</li><li>Infinite preset list</li><li>Highly configurable DMFLAGS and multiplayer settings</li></td>
+			<td rowspan="2"><li>Development is Static</li><li>might be overwhelming for casuals or newcomers</li></td>
+			<td rowspan="2"><li>ZDL levels of flexibility</li><li>May be a bit confusing for anyone familiar with other loaders</li><li>Profile setup is extensive and maybe a bit overwhelming, not for the impatient.</li></td>
+				<td><br/><abbr title="Executable Available">✅</abbr></td>
+				<td><br/><abbr title="binary Available">✅</abbr></td>
+				<td colspan="2"><br/><abbr title="not supported">❌</abbr></td>
+		</tr>
 	</tbody>
 </table>
 Other launchers
@@ -193,6 +205,7 @@ Other launchers
 			</ul>
 			</td>
 		</tr>
+		<tr><td><a Href="https://gitlab.com/sdcofer70/enyo-launcher/-/releases">Enyo launcher</a></td><td>Windows<br/>Linux (may need to be compiled for)</td><td><li>Simple and flexible<sup>✳️</sup></li><li>quick and easy setup</li><li></li></td><td><li><sup>✳️</sup>Does not support directories</li><li>No DMFLAGS and multiplayer settings</li></td><td><li>I would only recommend this if you only want a basic zdl alternative.</li><li>the output page doesn't seem to work the way it should.</li><li>Development is dead, with only bugfixes and minor things.</li><li><sub>✳️</sub>You can still load directories via commandline but all other files that come after must also be added via commandline</li></td></tr>
 	</tbody>
 </table>
 
