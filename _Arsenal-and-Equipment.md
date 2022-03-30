@@ -1,31 +1,30 @@
 <!-- Editors Note [D3X]:--READ ME BEFORE EDITING: https://github.com/D3X1KAXYZ/Project_Brutality/wiki/_PB3.0-Wiki-Editing-Readme
 -->
 <h1>Arsenal and Equipment</h1>
-<code>TODO: Populate with details, images, and classnames for PB3.0 weaponry and equipment.</code>
+<code>TODO: Populate with details, images, and classnames for PB3.0 weaponry and equipment.</code><br/>
+<code>TODO: Finish changing layout</code>
 <br/>To spawn an item, open the console and enter a spawn command
 <table>
-<thead><h3><th colspan="2">SLOT 1</th></h3></thead>
-<tr><th>Weapon</th><th>Spawn Command</th></tr>
-<tr><td>Fire Axe</td><td>Summon PB_Axe</td></tr>
-<tr><td>Mixom Beavertooth Chainsaw</td><td>Summon  PB_Chainsaw</td></tr>
+<h3><th rowspan="3">SLOT 1</th></h3><th>Weapon</th><th>Spawn Command</th>
+<tr><td>Fire Axe</td><td><code>Summon PB_Axe</code></td></tr>
+<tr><td>Mixom Beavertooth Chainsaw</td><td><code>Summon  PB_Chainsaw</code></td></tr>
 </table>
 <table>
-<thead><h3><th colspan="2">SLOT 2</th></h3></thead>
-<tr><th>Weapon</th><th>Spawn Command</th></tr>
-<tr><td>UAC-B950 .45 ACP Pistol</td><td>Summon  PB_Pistol</td></tr>
-<tr><td>UAC-B750  .500 ‘Hand Cannon’ Revolver</td><td>Summon  PB_Revolver</td></tr>
-<tr><td>⏫UAC-H54 ‘Martian Raptor’ Automag</td><td>Summon PB_Deagle</td></tr>
-<tr><td>UAC-17 Compact Submachine Gun</td><td>Summon PB_SMG</td></tr>
-<tr><td>MP40</td><td>Summon PB_MP40</td></tr>
+<h3><th rowspan="6">SLOT 2</th></h3><th>Weapon</th><th>Spawn Command</th>
+<tr><td>UAC-B950 .45 ACP Pistol</td><td><code>Summon  PB_Pistol</code></td></tr>
+<tr><td rowspan="2">UAC-B750  .500 ‘Hand Cannon’ Revolver<br/>⏫UAC-H54 ‘Martian Raptor’ Automag</td><td><code>Summon  PB_Revolver</code></td></tr>
+<tr><td><code>Summon PB_Deagle</code></td></tr>
+<tr><td>UAC-17 Compact Submachine Gun</td><td><code>Summon PB_SMG</code></td></tr>
+<tr><td>MP40</td><td><code>Summon PB_MP40</code></td></tr>
 </table>
 <table>
-<thead><h3><th colspan="2">SLOT 3</th></h3></thead>
-<tr><td>UAC GS10 Pump Shotgun</td><td>Summon  PB_Shotgun</td></tr>
-<tr><td>⏫Magazine Upgrade for the Pump Shotgun</td><td>Summon PB_SGMagazine</td></tr>
-<tr><td>Super Shotgun</td><td>Summon PB_SSG</td></tr>
-<tr><td>⏫Quad Shotgun Upgrade for the Super Shotgun</td><td>Summon PB_QuadSG</td></tr>
-<tr><td>Automatic Shotgun</td><td>Summon PB_Autoshotgun</td></tr>
-<tr><td>⏫Drum Upgrade for the Automatic Shotgun</td><td>Summon PB_AutoshotgunUpgrade</td></tr>
+<h3><th rowspan="7">SLOT 3</th></h3><th>Weapon</th><th>Spawn Command</th>
+<tr><td rowspan="2">UAC GS10 Pump Shotgun<br/>⏫Magazine Upgrade for the Pump Shotgun</td><td>Summon  PB_Shotgun</td></tr>
+<tr><td>Summon PB_SGMagazine</td></tr>
+<tr><td rowspan="2">Super Shotgun<br/>⏫Quad Shotgun Upgrade for the Super Shotgun</td><td>Summon PB_SSG</td></tr>
+<tr><td>Summon PB_QuadSG</td></tr>
+<tr><td rowspan="2">Automatic Shotgun<br/>⏫Drum Upgrade for the Automatic Shotgun</td><td>Summon PB_Autoshotgun</td></tr>
+<tr><td>Summon PB_AutoshotgunUpgrade</td></tr>
 </table>
 <table>
 <thead><h3><th colspan="2">SLOT 4</th></h3></thead>
