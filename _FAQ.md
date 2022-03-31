@@ -156,7 +156,7 @@ Developer Recommendations
 			<td rowspan="2"><li>Development is Static</li><li>might be overwhelming for casuals or newcomers</li></td>
 			<td rowspan="2"><li>ZDL levels of flexibility</li><li>May be a bit confusing for anyone familiar with other loaders</li><li>Profile setup is extensive and maybe a bit overwhelming, not for the impatient.</li></td>
 				<td><br/><abbr title="Executable Available">✅</abbr></td>
-				<td><br/><abbr title="binary Available">✅</abbr></td>
+				<td><br/><abbr title="can be compiled for">⚠️</abbr></td>
 				<td colspan="2"><br/><abbr title="not supported">❌</abbr></td>
 		</tr>
 	</tbody>
