@@ -2,6 +2,34 @@
 -->
 
 <h1> Frequently Asked Questions </h1>
+<!--
+<table>
+<td><details><summary><b>Table of contents</b></summary><ul>
+<hr/>
+<b>Ports</b><br/><ul>
+<a href="#what-port-do-i-use-to-pb30">What port do I use to PB3.0?</a><br/>
+<a>How do I play on IOS?</a><br/>
+<a>How do I play on Android?</a><br/>
+<a>Is it ok if I port it over to Zandronum?</a></ul><br/>
+<b>Loaders and Add-ons</b><br/><ul>
+<a>What is a loader?</a><br/>
+<a>Do I really need a loader?</a><br/>
+<a>Loader recommendations?</a><br/>
+<a>How to fix addon issues</a><br/>
+<a>Where can I find or share my add-ons for PB3.0?</a></ul><br/>
+<b>Project Brutality</b><br/><ul>
+<a>When will PB 3.0 be released?</a><br/>
+<a>Compatibility issues with bd and older pb addons?</a><br/>
+<a>Why we remove features and change sprites?</a><br/>
+<a>Motion blur: Laziness or <u><b><i>Artistic and logical decision</i></b></u>?</a><br/>
+<a>The logo and menu are overlapping.</a><br/>
+<a>How can I get more upgrades?</a><br/>
+<a>How can I reduce lag?</a><br/>
+<a>Download and/or extraction errors?</a><br/>
+<a>Do I have to change the extension?</a><br/>
+<a>I tried running the mod as a zip/pk3 file and it won't load.</a></ul>
+</ul></details></td>
+</table>-->
 
 <h3>Ports</h3>
 <details open><summary>Show/Hide</summary>
