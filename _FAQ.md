@@ -159,6 +159,23 @@ Developer Recommendations
 				<td><br/><abbr title="can be compiled for">⚠️</abbr></td>
 				<td colspan="2"><br/><abbr title="not supported">❌</abbr></td>
 		</tr>
+		<tr></tr><tr><td colspan="8"></td></tr>
+		<tr rowspan="2">
+		<td rowspan="2"><a href="https://www.doomlauncher.com/">Hakros<br/>Doom<br/>Launcher</a></td>
+		<td colspan="3"></td>
+				<th>Windows</th>
+				<th>Linux</th>
+				<th colspan="2">Mac</th>
+				</tr><tr>
+				<td rowspan="2"><li>Modern design<li>Custom GUI</li><li>comes with ports, freedoom, and map generators </li><li>Infinite preset list</li><li>has a built in mod downloader<br/><b>(NOTE: The version of PB3.0 available on hakros is old.)</b></li></td>
+			<td rowspan="2"><li>Development is unknown</li><ul>
+			<li>Not open source as far as I can tell</li>
+			</ul><li>no directory support</li></td>
+			<td rowspan="2"><li>This thing is more of a platform than a launcher.</li><li>Perfect for those who a just starting out.</li><li>Flexibility is a mixed bag.</li><li>there is just way too much to talk about that there is no way i can cover it all here.</li></td>
+				<td><br/><abbr title="Executable Available">✅</abbr></td>
+				<td><br/><abbr title="not supported">❌</abbr></td>
+				<td colspan="2"><br/><abbr title="not supported">❌</abbr></td>
+		</tr>
 	</tbody>
 </table>
 Other launchers
