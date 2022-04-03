@@ -222,7 +222,7 @@ Other launchers
 			</ul>
 			</td>
 		</tr>
-		<tr><td><a Href="https://gitlab.com/sdcofer70/enyo-launcher/-/releases">Enyo launcher</a></td><td>Windows<br/>Linux (may need to be compiled for)</td><td><li>Simple and flexible<sup>✳️</sup></li><li>quick and easy setup</li><li></li></td><td><li><sup>✳️</sup>Does not support directories</li><li>No DMFLAGS and multiplayer settings</li></td><td><li>I would only recommend this if you only want a basic zdl alternative.</li><li>the output page doesn't seem to work the way it should.</li><li>Development is dead, with only bugfixes and minor things.</li><li><sub>✳️</sub>You can still load directories via commandline but all other files that come after must also be added via commandline</li></td></tr>
+		<tr><td><a Href="https://gitlab.com/sdcofer70/enyo-launcher/-/releases">Enyo launcher</a></td><td>Windows<br/>Linux (may need to be compiled for)</td><td><li>Simple and flexible<sup>✳️</sup></li><li>quick and easy setup</li><li></li></td><td><li><sup>✳️</sup>Does not support directories</li><li>No DMFLAGS and multiplayer settings</li></td><td><li>I would only recommend this if you only want a basic zdl alternative.</li><li>Development is dead, with only bugfixes and minor things.</li><li><sub>✳️</sub>You can still load directories via commandline but all other files that come after must also be added via commandline</li><li>Console output requires <code>-stdout</code> to be added to the commandline options box</li></td></tr>
 	</tbody>
 </table>
 
