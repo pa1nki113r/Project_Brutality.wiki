@@ -305,6 +305,31 @@ If you are having performance issues with pb3.0, Try any of the following:
 <u>I tried running the mod as a zip/pk3 file and it won't load.</u>
 </H4>If you have gone through your load order and made sure that everything is correct, Your download may actually be corrupted sadly. Try redownloading the mod. If that fails, hop over to our discord server, where you can find a mirror link.</dd>
 </blockquote>
+<!--<dt><h4><u>Where is the PB HUD? HUD is missing completely, I currently have the old doom bar hud, or my hud looks way different.</u></h4></dt>
+<blockquote><dd>
+In short, the PB hud requires the althud to be off and the screen size to be set to 11.<br/>
+
+<details><summary>My hud looks way different.(althud)</summary>
+<img src="https://user-images.githubusercontent.com/18036439/161447053-a04355dd-d2e5-4214-b56f-5b98c1437a55.png" alt="althud"/>
+If this is similar to what your hud looks like, then you have the alternative hud enabled. To fix this, you can either type <code>hud_althud 0</code> into the console
+<img src="https://user-images.githubusercontent.com/18036439/161449893-31d2ae9d-64ea-46df-9537-6e32fafa6a5e.png" Alt="LZDooM Settings(hud)"/>
+<img src="https://user-images.githubusercontent.com/18036439/161449907-8fc325ba-bc20-4cc4-8778-471e185af2e7.png" alt="LZDooM HUD Settings(althud)"/>
+<img src="https://user-images.githubusercontent.com/18036439/161449918-59c3b633-253b-4fa0-9d58-3a258339e353.png" alt="LZDooM Alt hud settings(althud off)"/>
+<img src="https://user-images.githubusercontent.com/18036439/161450125-a2ca9ccb-26a2-4d2c-8840-9bb6f7bf6841.png" alt="LZDooM Settings(display)"/>
+<img src="https://user-images.githubusercontent.com/18036439/161450201-a48ccab9-3f00-46f8-a227-c9c3a057f3ec.png" alt="LZDooM Display Settings(screen size)"/>
+<img src="https://user-images.githubusercontent.com/18036439/161452642-7f10e45c-31ca-4d6d-8bb8-42681305a602.png" Alt="hud is missing because screensize is 12"/>
+<img src="https://user-images.githubusercontent.com/18036439/161461185-3719781f-7690-4bb5-a431-9cbf0cd70e15.png" alt="split image, Right=screen size 3 original doom hud"/>
+
+
+<img src="https://user-images.githubusercontent.com/18036439/161452410-8cd695d5-6477-4aa9-9b4f-dd91d4be6c02.png" alt="GZDooM Settings(hud)"/>
+<img src="https://user-images.githubusercontent.com/18036439/161452474-6f1ccbb3-99b3-43b3-a450-78ea4b2bd3ea.png" alt="GZDooM HUD Settings(althud)"/>
+<img src="https://user-images.githubusercontent.com/18036439/161452548-ed75a4f0-8536-4dd0-8e3c-78ff0993a14e.png" alt="GZDooM Alt hud settings(althud off)"/>
+<img src="https://user-images.githubusercontent.com/18036439/161452334-47453635-f089-4163-ac90-4e6124a354db.png" alt="GZDooM Settings(display)"/>
+<img src="https://user-images.githubusercontent.com/18036439/161452601-9e542de6-c83a-41bc-83d0-26b47f228f0a.png" alt="GZDooM Display Settings(screen size)"/>
+
+</details>
+</dd></blockquote>-->
+
 <!--editor note[D3X]: kamils compressed build-->
 </dl>
 </details>
