@@ -38,6 +38,9 @@
 	<dd><blockquote>You can play using <a title="Buy it here" href="https://play.google.com/store/apps/details?id=com.opentouchgaming.deltatouch&hl=en_US&gl=US">Delta Touch</a>.<Sup><b>Note:</b> We are not sponsored by or affiliated with Delta Touch or Open Touch Gaming.</Sup><br>There are currently no other PB compatible Gzdoom ports for android at the time of of writing this.</blockquote></dd>
 	<dt><h4><u>Is it ok if I port it over to Zandronum?</u></h4></dt>
 	<dd><blockquote>You are welcome to try, though do be respectful of our work and use proper modding etiquette.</blockquote></dd>
+	<dt><h4><u>LZDooM and/or GZDooM keep giving me an error saying "OpenGL not accelerated!"</u></h4></dt>
+	<dd><blockquote>This is a known issue with GZDooM (and LZDooM) and Intel integrated graphics drivers. Not entirely sure as to why, but that is not really important.<br/> Just download <a href="https://github.com/alexey-lysiuk/tools/raw/master/wtfi/Release/wtfi.exe">WTFI</a> and place it in the same folder as your source port executable.<br/>Drag and drop your source port's executable file onto wtfi.exe and let it do its thing.
+<br/>Once its done, you should be able to run gzdoom or lzdoom normally.</blockquote></dd>
 </dl>
 </details>
 
