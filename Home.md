@@ -2,7 +2,7 @@
 -->
 <blockquote><code>NOTE: The wiki is a Work in Progress. Many pages are either blank, incomplete, or just need polished.</code></blockquote>
 
-# PROJECR BRUTALITY 3.0 WIKI ![Project Brutality 3 logo](/pa1nki113r/Project_Brutality/blob/master/HIRES/M_DOOMPB.png)
+# PROJECT BRUTALITY 3.0 WIKI ![Project Brutality 3 logo](/pa1nki113r/Project_Brutality/blob/master/HIRES/M_DOOMPB.png)
 
 ## The NEW Project Brutality
 _Please note: Project Brutality is currently in active development. Everything is subject to change and are not reflective of the final state._
