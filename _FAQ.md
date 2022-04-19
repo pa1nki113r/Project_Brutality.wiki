@@ -62,6 +62,7 @@ Developer Recommendations
 <th rowspan=2>key</th><td>W</td><td>L</td><td>M</td><td>✅</td><td>⚠️</td><td>❌</td><td>❕</td><td>❓</td>
 <tr><td>Windows</td><td>Linux</td><td>Mac</td><td>Binary<br/>Available</td><td>Can be compiled for</td><td>not supported</td><td>some self assembly required</td><td>Unknown</td></tr>
 </table></details>
+
 <table>
 	<thead>
 		<tr>
@@ -69,43 +70,69 @@ Developer Recommendations
 			<th>Pros</th>
 			<th>Cons</th>
 			<th>Notes</th>
-			<th colspan="4">Platforms</th>
 		</tr>
 	</thead>
 	<tbody>
-	<tr><td colspan="8"></td></tr>
-	<tr rowspan="3">
-	<td rowspan="3"><abbr title="ZDoom launcher">ZDL</abbr><br/><sup>zdoom launcher</sup><br/><br/>Releases:<BR/><a Href="https://github.com/lcferrum/qzdl/releases" title="release date: May 2, 2019&#10;Latest activity: May 22, 2019 (inactive)">3-1.1</a><BR/><a href="https://github.com/qbasicer/qzdl/releases/tag/v3.2.2.2-stable" title="original qzdl&#10;release date: Oct 26, 2013&#10;Latest activity: Oct 5, 2021 (slow)">3.2.2.2</a></td>
-<td colspan="3"></td>
-				<th>Fork</th>
-				<th><abbr title="Windows">W</abbr></th>
-				<th><abbr Title="Linux">L</abbr></th>
-				<th><abbr title="Mac OS">M</abbr></th>
-				</tr><tr>
-		<td rowspan="2"><li>A popular launcher</li><li>Simple and Flexible</li></td>
-			<td rowspan="2"><li>Configs dont always work</li><li>Development is stale</li><li>No built-in library function</li></td>
-			<td rowspan="2"><li>There are several different forks, making finding the latest version confusing.</li>
-			<li>Version 3.2.2.2 is the last qbasicer build to include binaries.<br/>Newer versions do exist but they require users to compile it themselves into a binary.</li></td>
-				<th>lcferrum<br/>3-1.1</th>
-				<td><br/><abbr title="Executable Available">✅</abbr></td>
-				<td><br/><abbr title="binary Available">✅</abbr></td>
-				<td><br/><abbr title="can be compiled for">⚠️</abbr></td>
-				</tr>
-				<tr>
-				<th>qbasicer<br/>3.2.2.2</th>
-				<td><br/><abbr title="Executable Available">✅</abbr></td>
-				<td><br/><abbr title="can be compiled for">⚠️</abbr></td>
-				<td><br/><abbr title="can be compiled for">⚠️</abbr></td>
+		<tr><td colspan="8"></td></tr>
+		<tr rowspan="3">
+			<td rowspan="3"><abbr title="ZDoom launcher"><h6>ZDL</h6></abbr><br/><sup>zdoom launcher</sup><br/><br/>Releases:<BR/><a Href="https://github.com/lcferrum/qzdl/releases" title="release date: May 2, 2019&#10;Latest activity: May 22, 2019 (inactive)">3-1.1</a><BR/><a href="https://github.com/qbasicer/qzdl/releases/tag/v3.2.2.2-stable" title="original qzdl&#10;release date: Oct 26, 2013&#10;Latest activity: Oct 5, 2021 (slow)">3.2.2.2</a></td>
 		</tr>
+		<tr>
+			<td colspan="3" align="center"><details><summary>Platforms:</summary>
+				<table>
+					<th>lcferrum 3-1.1</th>
+					<th><abbr title="Windows">Windows</abbr></th>
+						<td><abbr title="Executable Available">✅</abbr></td>
+					<th><abbr Title="Linux">Linux</abbr></th>
+						<td><abbr title="binary Available">✅</abbr></td>
+					<th><abbr title="Mac OS">Mac OS</abbr></th>
+						<td><abbr title="can be compiled for">⚠️</abbr></td>
+					<tr>
+					<th>qbasicer 3.2.2.2</th>
+					<th><abbr title="Windows">Windows</abbr></th>
+						<td><abbr title="Executable Available">✅</abbr></td>
+					<th><abbr Title="Linux">Linux</abbr></th>
+						<td><abbr title="can be compiled for">⚠️</abbr></td>
+					<th><abbr title="Mac OS">Mac OS</abbr></th>
+						<td><abbr title="can be compiled for">⚠️</abbr></td>
+					</tr>
+				</table>
+				</details>
+			</td>
+		</tr>
+		<tr>
+			<td><li>A popular launcher</li><li>Simple and Flexible</li></td>
+			<td><li>Configs dont always work</li><li>Development is stale</li><li>No built-in library function</li></td>
+			<td>
+				<li>There are several different forks, making finding the latest version confusing.</li>
+				<li>Version 3.2.2.2 is the last qbasicer build to include binaries.<br/>Newer versions do exist but they require users to compile it themselves into a binary.</li>
+			</td>
+		</tr>
+	<!--/tbody-->
+<!--/table-->
+<!--divider-->
+<!--table-->
+	<!--tbody-->
 		<tr><td colspan="8"></td></tr>
 		<tr>
-		<td rowspan="2"><a href="https://github.com/Youda008/DoomRunner/releases">DoomRunner</a></td>
-		<td colspan="3"></td>
-		<th>other</th>
-				<th><abbr title="Windows">W</abbr></th>
-				<th><abbr Title="Linux">L</abbr></th>
-				<th><abbr title="Mac OS">M</abbr></th>
-		</tr><tr>
+			<td rowspan="4"><h6><a href="https://github.com/Youda008/DoomRunner/releases">DoomRunner</a></h6></td>
+		</tr>
+		<tr>
+			<td colspan="3" align="center"><details><summary>Platforms:</summary>
+				<table>
+					<th>other</th>
+						<td><a href="https://aur.archlinux.org/packages/doomrunner" title="Download via Package Manager">Arch-linux</a></td>
+					<th><abbr title="Windows">Windows</abbr></th>
+						<td><abbr title="Executable Available x32 and x64">✅</abbr></td>
+					<th><abbr Title="Linux">Linux</abbr></th>
+						<td><abbr title="binary Available">✅</abbr></td>
+					<th><abbr title="Mac OS">Mac OS</abbr></th>
+						<td><abbr title="not compatible">❌</abbr></td>
+				</table>
+				</details>
+			</td>
+		</tr>
+		<tr>
 			<td rowspan="1">
 				<ul>
 					<li>Flexible</li>
@@ -119,66 +146,101 @@ Developer Recommendations
 				</ul>
 			</td>
 			<td rowspan="1">
-				<ul>
-					<li>Similar feature set and design to zde</li>
+			<ul>
+				<li>Similar feature set and design to zde</li>
 					<ul>
 						<li>Does not have a built in console output logger</li>
 					</ul>
 					<li>Development seems to be slow but active</li>
 				</ul>
 			</td>
-				<td><a href="https://aur.archlinux.org/packages/doomrunner" title="Download via Package Manager">Arch-linux</a></td>
-				<td><br/><abbr title="Executable Available x32 and x64">✅</abbr></td>
-				<td><br/><abbr title="binary Available">✅</abbr></td>
-				<td><br/><abbr title="not compatible">❌</abbr></td>
-				</tr>
-				<tr></tr><tr><td colspan="8"></td></tr>
-		<tr rowspan="2">
-		<td rowspan="2"><a href="/FreaKzero/ssgl-doom-launcher/releases/tag/v2.0.0-devpreview.24"><abbr title="Super Shotgun Launcher">SSGL</abbr></a><br/><sub>super shotgun launcher</sub></td>
-		<td colspan="3"></td>
-				<th>Windows</th>
-				<th>Linux</th>
-				<th colspan="2">Mac</th>
-				</tr><tr>
-			<td rowspan="2"><li>Modern design<li>GUI Themes</li><li>Perfect for beginners</li><li>Good for casual players</li><li>Multi-platform (Windows, Mac, Linux)</li></td>
-			<td rowspan="2"><li>Development is slow</li><li>Not so great for veterans</li><li>Not as flexible as the above</li></td>
-			<td rowspan="2"><li>Works best with simple directory layouts</li><li>May be a bit confusing for anyone familiar with other loaders</li><li>Loading directories and files with unrecognized extensions require command-line</li></td>
-				<td><br/><abbr title="Executable Available">✅</abbr></td>
-				<td><br/><abbr title="binary Available">✅</abbr></td>
-				<td colspan="2"><br/><abbr title="binary Available">✅</abbr></td>
 		</tr>
-		<tr></tr><tr><td colspan="8"></td></tr>
-		<tr rowspan="2">
-		<td rowspan="2"><a href="https://nephrite.uk/arachnotron">Arachnatron<br/>Launcher</a></td>
-		<td colspan="3"></td>
-				<th>Windows</th>
-				<th>Linux</th>
-				<th colspan="2">Mac</th>
-				</tr><tr>
-			<td rowspan="2"><li>Modern design<li>Custom GUI</li><li>Flexible</li><li>Infinite preset list</li><li>Highly configurable DMFLAGS and multiplayer settings</li></td>
-			<td rowspan="2"><li>Development is Static</li><li>might be overwhelming for casuals or newcomers</li></td>
-			<td rowspan="2"><li>ZDL levels of flexibility</li><li>May be a bit confusing for anyone familiar with other loaders</li><li>Profile setup is extensive and maybe a bit overwhelming, not for the impatient.</li></td>
-				<td><br/><abbr title="Executable Available">✅</abbr></td>
-				<td><br/><abbr title="can be compiled for">⚠️</abbr></td>
-				<td colspan="2"><br/><abbr title="not supported">❌</abbr></td>
+	<!--/tbody>
+</table>
+				
+<table>
+	<tbody-->
+		<tr>
+		<tr></tr>
+		<tr><td colspan="8"></td></tr>
+		<tr>
+			<td rowspan="3"><H6><a href="/FreaKzero/ssgl-doom-launcher/releases/tag/v2.0.0-devpreview.24"><abbr title="Super Shotgun Launcher">SSGL</abbr></a></H6><br/><sub>super shotgun launcher</sub></td>
 		</tr>
-		<tr></tr><tr><td colspan="8"></td></tr>
-		<tr rowspan="2">
-		<td rowspan="2"><a href="https://www.doomlauncher.com/">Hakros<br/>Doom<br/>Launcher</a></td>
-		<td colspan="3"></td>
-				<th>Windows</th>
-				<th>Linux</th>
-				<th colspan="2">Mac</th>
-				</tr><tr>
-				<td rowspan="2"><li>Modern design<li>Custom GUI</li><li>comes with ports, freedoom, and map generators </li><li>Infinite preset list</li><li>has a built in mod downloader<br/><b>(NOTE: The version of PB3.0 available on hakros is old.)</b></li></td>
-			<td rowspan="2"><li>Development is unknown</li><ul>
+		<tr>
+			<td colspan="3" align="center"><details><summary>Platforms:</summary>
+				<table>
+					<th>Windows</th>
+						<td><abbr title="Executable Available">✅</abbr></td>
+					<th>Linux</th>
+						<td><abbr title="binary Available">✅</abbr></td>
+					<th>Mac OS</th>
+						<td><abbr title="binary Available">✅</abbr></td>
+				</table>
+				</details>
+			</td>
+		</tr>
+		<tr>
+			<td><li>Modern design<li>GUI Themes</li><li>Perfect for beginners</li><li>Good for casual players</li><li>Multi-platform (Windows, Mac, Linux)</li></td>
+			<td><li>Development is slow</li><li>Not so great for veterans</li><li>Not as flexible as the above</li></td>
+			<td><li>Works best with simple directory layouts</li><li>May be a bit confusing for anyone familiar with other loaders</li><li>Loading directories and files with unrecognized extensions require command-line</li></td>
+		</tr>
+	<!--/tbody>
+</table>
+
+<table>
+	<tbody-->
+		<tr><td colspan="8"></td></tr>
+		<tr>
+			<td rowspan="3"><H6><a href="https://nephrite.uk/arachnotron">Arachnatron<br/>Launcher</a></H6></td>
+		</tr>
+		<tr>
+			<td colspan="3" align="center"><details><summary>Platforms:</summary>
+				<table>
+					<th>Windows</th>
+						<td><abbr title="Executable Available">✅</abbr></td>
+					<th>Linux</th>
+						<td><abbr title="can be compiled for">⚠️</abbr></td>
+					<th>Mac OS</th>
+						<td><abbr title="not supported">❌</abbr></td>
+				</table>
+				</details>
+			</td>
+		</tr>
+		<tr>
+			<td><li>Modern design<li>Custom GUI</li><li>Flexible</li><li>Infinite preset list</li><li>Highly configurable DMFLAGS and multiplayer settings</li></td>
+			<td><li>Development is Static</li><li>might be overwhelming for casuals or newcomers</li></td>
+			<td><li>ZDL levels of flexibility</li><li>May be a bit confusing for anyone familiar with other loaders</li><li>Profile setup is extensive and maybe a bit overwhelming, not for the impatient.</li></td>
+		</tr>
+	<!--/tbody>
+</table>
+
+<table>
+	<tbody-->
+		<tr><td colspan="8"></td></tr>
+		<tr>
+			<td rowspan="4"><H6><a href="https://www.doomlauncher.com/">Hakros<br/>Doom<br/>Launcher</a></H6></td>
+		</tr>
+		<tr>
+			<td colspan="3" align="center"><details><summary>Platforms:</summary>
+				<table>
+					<th>Windows</th>
+						<td><abbr title="Executable Available">✅</abbr></td>
+					<th>Linux</th>
+						<td><abbr title="not supported">❌</abbr></td>
+					<th>Mac OS</th>
+						<td><abbr title="not supported">❌</abbr></td>
+				</table>
+				</details>
+			</td>
+		</tr>
+		<tr>
+			<td><li>Modern design<li>Custom GUI</li><li>comes with ports, freedoom, and map generators </li><li>Infinite preset list</li><li>has a built in mod downloader</li></td>
+			<td><li>Development is unknown</li><ul>
 			<li>Not open source as far as I can tell</li>
 			</ul><li>no directory support</li></td>
-			<td rowspan="2"><li>This thing is more of a platform than a launcher.</li><li>Perfect for those who a just starting out.</li><li>Flexibility is a mixed bag.</li><li>there is just way too much to talk about that there is no way i can cover it all here.</li></td>
-				<td><br/><abbr title="Executable Available">✅</abbr></td>
-				<td><br/><abbr title="not supported">❌</abbr></td>
-				<td colspan="2"><br/><abbr title="not supported">❌</abbr></td>
+			<td><li>This thing is more of a platform than a launcher.</li><li>Perfect for those who a just starting out.</li><li>Flexibility is a mixed bag.</li><li>there is just way too much to talk about that there is no way i can cover it all here.</li></td>
 		</tr>
+		<tr><td colspan="3"><b>(NOTE: The version of PB3.0 available on hakros is old.)</b></td></td>
 	</tbody>
 </table>
 Other launchers
