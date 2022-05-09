@@ -332,7 +332,7 @@ Other launchers
 <dl>
 	<dt><u><h4>When will PB 3.0 be released?</h4></u></dt>
 	<blockquote><dd>When its done. We do not have a date or an estimate. It could come out tomorrow, it could come out in 10 years, or it could never come out. It would be nice if we could see the future, but we cannot. We have a lot of work to do, so please be patient. If you need your PB fix, play PB 2.03 or <a href="https://github.com/pa1nki113r/Project_Brutality/archive/refs/heads/master.zip"> download the 3.0 dev build.</a></dd></blockquote>
-	<dt>Why is it taking so long? BD came out years ago. Why don't my BD and old PB add-ons work with the latest dev build?</dt><br>
+	<dt><u><h4>Why is it taking so long? BD came out years ago. Why don't my BD and old PB add-ons work with the latest dev build?</h4></u></dt><br>
 	<blockquote><dd>Over the years, PB has evolved from a mere addon to a extended version of brutal doom. With 3.0, however, We are breaking away from BD entirely and completely overhauling the mod. Once the mod is finished, it will have a New gore system (powered by nashgore), new  monsters and AI, New weapons and sprites, etc. Currently, we are in the middle of the weapon overhaul, and have started overhauling some monster code. There is still a lot more to do, and nothing is exactly set in stone, so keep this in mind while playing.
 </dd></blockquote>
 <dt><h4>I don't like <code>insert New feature/sprite/etc here</code>. Why did you remove <code>insert old feature/sprite set/etc here</code>? Please bring <code>insert old feature/sprite set/etc here</code> back.</h4></dt>
