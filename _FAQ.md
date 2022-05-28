@@ -408,6 +408,10 @@ in both cases though, your screen size is not set to 11 and both situations can 
 </ul></details>
 </details></ul>
 </dd></blockquote>
+<dt><H4><u>I can't move! I have already tried reinstalling GZDooM but nothing works. If i blow myself up then the game crashes/errors out.</u></H4></dt>
+<blockquote>
+<dd><b><sub>TL;DR: Delete your gzdoom.ini and relaunch the game.</sub></b><br/><br/> We are aware of this. It's too rare and unpredictable to recreate and test ourselves, but common enough that we have an idea/theory of what might be happening and how to "fix" it. For whatever reason, the ini file sometimes gets corrupted or doesn't initialize/generate properly upon first time launch. Not everyone faces this issue, so its hard to know for sure what is truly happening. all we do know is that deleting the ini and relaunching gzdoom seems to fix this issue.<br/>You can find the gzdoom.ini file in the same folder that you have gzdoom installed.</dd>
+</blockquote>
 
 <!--editor note[D3X]: kamils compressed build-->
 </dl>
