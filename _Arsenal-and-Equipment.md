@@ -2,8 +2,8 @@
 -->
 <h1>Arsenal and Equipment</h1>
 <code>TODO: Populate with details, images, and classnames for PB3.0 weaponry and equipment.</code><br/>
-
-<br/>To spawn an item, open the console and enter a spawn command
+<br/>To spawn an item, open the console and enter a spawn command.<br/>You can add items directly to your inventory by typing <code>give</code> or remove items with the command <code>take</code>, instead of <code>summon</code>.<br/>Example: <code>Give PB_Axe</code><code>Take PB_MP40</code>
+<h2>Weaponary</h2>
 <table>
 <h3><th rowspan="3">SLOT 1</th></h3><th>Weapon</th><th>Spawn Command</th>
 <tr><td>Fire Axe</td><td><code>Summon PB_Axe</code></td></tr>
@@ -74,4 +74,14 @@
 <thead><th>Item</th><th>Summon Command</th></thead>
 <tr><td>Revenant Missile Launcher</td><td><code>Summon Quicklauncher</code></td></tr>
 <tr><td>Leech Equipment</td><td><code>Summon LeechGrenade</code></td></tr>
+</table>
+<h2>Keys</h2>
+<table>
+<thead><th>Item</th><th>Summon Command</th></thead>
+<td>Red Skullkey</td><td><code>Summon PB_RedSkull</code></td>
+<tr><td>Blue Skullkey</td><td><code>Summon PB_BlueSkull</code></td></tr>
+<tr><td>Yellow Skullkey</td><td><code>Summon PB_YellowSkull</code></td></tr>
+<tr><td>Red Key Card</td><td><code>Summon PB_Redcard</code></td></tr>
+<tr><td>Blue Key Card</td><td><code>Summon PB_Bluecard</code></td></tr>
+<tr><td>Yellow Key Card</td><td><code>Summon PB_Yellowcard</code></td></tr>
 </table>
