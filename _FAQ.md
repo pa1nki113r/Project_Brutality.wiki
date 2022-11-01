@@ -371,6 +371,8 @@ To download the latest build, scroll up to the top and click the green button la
 <h4><u>Do I have to change the extension? how do I change it to a pk3?</u></h4>Nope. GZDooM and LZDooM support zip files. The only reason you would need to change the extension is if you were either using some editting software or loader that didn't allow zip files.<br/><sub>PS. All you need to do to turn the zip file into a pk3 file is to change the extension.</sub><br/><H4>
 <u>I tried running the mod as a zip/pk3 file and it won't load.</u>
 </H4>If you have gone through your load order and made sure that everything is correct, Your download may actually be corrupted sadly. Try redownloading the mod. If that fails, hop over to our discord server, where you can find a mirror link.<br/>
+<h4><u>... but, I am using Delta Touch. Its not recognizing the file.</u></h4>
+Delta Touch now supports Zip files as well. Update your app and make sure you put the mod in the correct location.
 </dd>
 </blockquote>
 <dt><h4><u>Where is the PB HUD? HUD is missing completely, I currently have the old doom bar hud, or my hud looks way different.</u></h4></dt>
