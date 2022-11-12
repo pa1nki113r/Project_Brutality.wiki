@@ -15,7 +15,7 @@
 <tr><td rowspan="2">UAC-B750  .500 ‘Hand Cannon’ Revolver<br/>⏫UAC-H54 ‘Martian Raptor’ Automag</td><td><code>Summon  PB_Revolver</code></td></tr>
 <tr><td><code>Summon PB_Deagle</code></td></tr>
 <tr><td>UAC-17 Compact Submachine Gun</td><td><code>Summon PB_SMG</code></td></tr>
-<tr><td>MP40</td><td><code>Summon PB_MP40</code></td></tr>
+<tr><td>Maschinenpistole 40</td><td><code>Summon PB_MP40</code></td></tr>
 </table>
 <table>
 <h3><th rowspan="7">SLOT 3</th></h3><th>Weapon</th><th>Spawn Command</th>
