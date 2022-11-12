@@ -60,14 +60,13 @@
 <table>
 <h3><th rowspan="4">SLOT 9</th></h3><th>Weapon</th><th>Spawn Command</th>
 <tr><td>B.F.G. 9000 MK. IV</td><td><code>Summon PB_BFG9000</code></td></tr>
-<tr><td>B.F.G. Prototype Beam 11k</td><td><code>Summon PB_BFGBeam</code></td></tr>
+<tr><td>The Unmaker</td><td><code>Summon PB_Unmaker</code></td></tr>
 <tr><td>Black Hole Generator</td><td><code>Summon BHGen</code></td></tr>
 </table>
 <table>
 <h3><th rowspan="5">SLOT 0</th></h3><th>Weapon</th><th>Spawn Command</th>
 <tr><td>Demon Tech Rifle</td><td><code>Summon PB_Demontech</code></td></tr>
-<tr><td rowspan="2">UAC-M3 Flamethrower<br/>⏫The Unmaker</td><td><code>Summon PB_Flamethrower</code></td></tr>
-<tr><td><code>Summon PB_Unmaker</code></td></tr>
+<tr><td rowspan="2">UAC-M3 Flamethrower</td><td><code>Summon PB_Flamethrower</code></td></tr>
 </table>
 <h2>Equipment</h2>
 <table>
