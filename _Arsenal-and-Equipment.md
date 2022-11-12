@@ -66,7 +66,8 @@
 <table>
 <h3><th rowspan="5">SLOT 0</th></h3><th>Weapon</th><th>Spawn Command</th>
 <tr><td>Demon Tech Rifle</td><td><code>Summon PB_Demontech</code></td></tr>
-<tr><td rowspan="2">UAC-M3 Flamethrower</td><td><code>Summon PB_Flamethrower</code></td></tr>
+<tr><td rowspan="2">UAC-M3 Flamethrower<br/>⏫UAC-M3 Flamethrower Backpack Upgrade</td><td><code>Summon PB_Flamethrower</code></td></tr>
+<tr><td><code>Summon PB_FlamethrowerUpgrade</code></td></tr>
 </table>
 <h2>Equipment</h2>
 <table>
