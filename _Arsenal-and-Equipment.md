@@ -46,7 +46,7 @@
 </table>
 <table>
 <h3><th rowspan="5">SLOT 7</th></h3><th>Weapon</th><th>Spawn Command</th>
-<tr><td>UAC-M1 Plasma Rifle</td<<td><code>Summon PB_M1Plasma</code></td></tr>
+<tr><td>UAC-M1 Plasma Rifle</td><td><code>Summon PB_M1Plasma</code></td></tr>
 <tr><td rowspan="2">UAC-M2 Heavy Plasma Rifle<br/>⏫UAC-M2 Heavy Plasma Rifle Lighting Upgrade</td><td><code>Summon PB_M2Plasma</code></td></tr>
 <tr><td><code>Summon PB_M2Upgrade</code></td></tr>
 </table>
