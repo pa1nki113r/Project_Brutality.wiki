@@ -255,17 +255,19 @@ Other launchers
 		</tr>
 	<tbody>
 		<tr>
-		<td><a Href="https://www.moddb.com/mods/doom-mod-loader/news/doom-mod-loader-v24-is-out"><abbr title="Doom mod loader">DML</abbr></a></td>
+		<td><a Href="https://p36software.net/downloads/download_page?id=DML2"><abbr title="Doom mod loader">DML</abbr></a></td>
 		<td><dl>
 		<dt>Stable</dt>
 		<dd>Windows (.exe)</dd>
+		<dd>linux (requires Mono)</dd>
+		<dd>Mac OS (requires Mono)</dd>
 		<dt>Beta</dt>
 		<dd>Windows (.exe)</dd>
 		</dl></td>
 			<td><li>Flexible</li><li>Library allows multiple paths</li><li>Port video and rendering settings</li></td>
 			<td><li>UI is window heavy</li><li>Has issues with UI refresh/updates</li></td>
 			<td><li>Might be a bit overwhelming at first</li><li>UI text and elements are not uniform</li><li>Loading directories and files with unrecognized extensions require command-line</li>
-			<li>Windows only</li></td>
+			<li>Linux and Mac OS requires extra setup.</li></td>
 		</tr>
 		<tr>
 		<td><a Href="https://sourceforge.net/projects/zdexe/files/"><abbr title="ZDoom executor">ZDE</abbr></a></td>
